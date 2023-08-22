@@ -1,4 +1,4 @@
-## 🔧 How to Install for Development
+# 🔧 How to Install for Development
 
 Install NodeJS https://nodejs.org/en
 
@@ -34,6 +34,8 @@ Enter `w` to open the app in your browser. You can download expo go on your iOS 
 
 If you see our login screen, you're good to go!
 
-Open up your favorite IDE (we're using VSCode) https://code.visualstudio.com/
-
 Now you can get started developing :D
+
+# Additional Useful Set-up
+
+We're using VSCode with Prettier and React Native Tools
