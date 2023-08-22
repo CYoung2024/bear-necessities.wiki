@@ -30,7 +30,7 @@ Download some dependencies `npm install expo-updates`
 
 You'll need to download these dependencies inside \ood-app as well.
 
-Start the app `expo start`
+Start the app `npx expo start`
 
 Enter `w` to open the app in your browser. You can download expo go on your iOS or Android device to see what the app looks like on a cell phone. The app can also be launched on an emulator on your device.
 
