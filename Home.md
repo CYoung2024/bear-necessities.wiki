@@ -1,4 +1,4 @@
-Bear Necessities
+## Bear Necessities
 
 App made by cadets, for cadets.
 
