@@ -1,1 +1,39 @@
-how to download for development
+## 🔧 How to Install for Development
+
+Install NodeJS https://nodejs.org/en
+
+Install Expo command line interface: `npm install expo-cli --global`
+
+Navigate in cmd to somewhere easily accessible. (maybe your desktop)
+
+Create a temporary app. We're going to steal a folder from this app. `npx create-expo-app --template`
+
+Enter `Y` to proceed.
+
+Choose the Blank template.
+
+Name the temporary app whatever you want.
+
+Now clone the repo.
+
+Copy the node_modules folder from your temporary app into \cga-cadet-app in the repo.
+
+Also copy the node_modules folder into \cga-ood-app in the repo.
+
+We won't need the temporary app from this point onward, you can delete it.
+
+Navigate to \cga-cadet-app in the command line.
+
+Download some dependencies `npm install expo-updates`
+
+You'll need to download these dependencies inside \cga-ood-app as well.
+
+Start the app `expo start`
+
+Enter `w` to open the app in your browser. You can download expo go on your iOS or Andriod device to see what the app looks like on a cell phone. The app can also be launched on an emulator on your device.
+
+If you see our login screen, you're good to go!
+
+Open up your favorite IDE (we're using VSCode) https://code.visualstudio.com/
+
+Now you can get started developing :D
