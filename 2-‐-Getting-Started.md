@@ -16,8 +16,6 @@ Name the temporary app whatever you want.
 
 Now clone the repo.
 
-Ask someone on the dev team for secret-config.ts. Place this file inside \bear-necessities
-
 Copy \node_modules from your temporary app into \cadet-app in the repo.
 
 Also copy \node_modules into \ood-app in the repo.
@@ -29,6 +27,8 @@ Navigate to \cadet-app in the command line.
 Download some dependencies `npm install expo-updates`
 
 You'll need to download these dependencies inside \ood-app as well.
+
+Ask someone on the dev team for secret-config.ts. Place this file inside \bear-necessities
 
 Start the app `npx expo start`
 
