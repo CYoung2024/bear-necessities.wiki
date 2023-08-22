@@ -16,17 +16,19 @@ Name the temporary app whatever you want.
 
 Now clone the repo.
 
-Copy the node_modules folder from your temporary app into \cga-cadet-app in the repo.
+Ask someone on the dev team for secret-config.ts. Place this file inside \bear-necessities
 
-Also copy the node_modules folder into \cga-ood-app in the repo.
+Copy \node_modules from your temporary app into \cadet-app in the repo.
+
+Also copy \node_modules into \ood-app in the repo.
 
 We won't need the temporary app from this point onward, you can delete it.
 
-Navigate to \cga-cadet-app in the command line.
+Navigate to \cadet-app in the command line.
 
 Download some dependencies `npm install expo-updates`
 
-You'll need to download these dependencies inside \cga-ood-app as well.
+You'll need to download these dependencies inside \ood-app as well.
 
 Start the app `expo start`
 
@@ -36,6 +38,6 @@ If you see our login screen, you're good to go!
 
 Now you can get started developing :D
 
-# Additional Useful Set-up
+# Additional Set-up
 
 We're using VSCode with Prettier and React Native Tools
