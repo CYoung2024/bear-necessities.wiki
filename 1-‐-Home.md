@@ -8,6 +8,8 @@ Includes:
 - Super fun messageboard
 - and more!
 
+
+
 ## We're building 2+ additional apps...
 
 Bear Necessities is intended to be a cross-platform app that cadets will visit on a daily basis, whether it's using their mobile devices or their laptops. In order to support this app, we need a couple of other apps as well.
@@ -15,6 +17,8 @@ Bear Necessities is intended to be a cross-platform app that cadets will visit o
 This web-only app allows OODs to check in on the accountability of their company, send messages without flooding everybody's emails, and react to a fire alarm efficiently.
 ### POD app (maybe)
 ### RCDO app (maybe)
+
+
 
 ## ⚙️ Tech Stack
 
