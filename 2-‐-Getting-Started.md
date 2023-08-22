@@ -38,6 +38,6 @@ If you see our login screen, you're good to go!
 
 Now you can get started developing :D
 
-# Additional Set-up
+# 🖥️ Additional Set-up
 
 We're using VSCode with Prettier and React Native Tools
