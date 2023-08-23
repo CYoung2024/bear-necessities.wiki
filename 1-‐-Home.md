@@ -10,7 +10,7 @@ Includes:
 
 
 
-# ➕︎ We're building additional apps...
+# 💻 We're building additional apps...
 
 Bear Necessities is intended to be a cross-platform app that cadets will visit on a daily basis, whether it's using their mobile devices or their laptops. In order to support this app, we need a couple of other apps as well.
 ## ⭐ OOD app
