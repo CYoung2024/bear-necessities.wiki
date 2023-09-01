@@ -6,3 +6,6 @@ https://cgacademy-my.sharepoint.com/:p:/g/personal/charles_r_young_uscga_edu/EdT
 
 Framework analysis
 https://cgacademy-my.sharepoint.com/:w:/g/personal/charles_r_young_uscga_edu/EY6w6q6uy3JElIH9VPKBXD0BiEwxZeHab-AWn2M0OjDnQw?e=GvM1uE
+
+Requirements
+https://cgacademy-my.sharepoint.com/:w:/g/personal/charles_r_young_uscga_edu/ETc06bmOSY1PgUMGJiyeRU0B7e41QEuIJbzsyaYwOdHZ4Q?e=Myh8Wi
