@@ -9,3 +9,6 @@ https://cgacademy-my.sharepoint.com/:w:/g/personal/charles_r_young_uscga_edu/EY6
 
 Requirements
 https://cgacademy-my.sharepoint.com/:w:/g/personal/charles_r_young_uscga_edu/ETc06bmOSY1PgUMGJiyeRU0B7e41QEuIJbzsyaYwOdHZ4Q?e=Myh8Wi
+
+Initial research paper
+https://cgacademy-my.sharepoint.com/:w:/g/personal/charles_r_young_uscga_edu/EV08fD4q_wdFvNCyEd9hTtwBBk4G8MfRO7xQe1LRw47GdQ?e=Vs6eTR
