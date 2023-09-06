@@ -15,7 +15,7 @@ Includes:
 Bear Necessities is intended to be a cross-platform app that cadets will visit on a daily basis, whether it's using their mobile devices or their laptops. In order to support this app, we need a couple of other apps as well.
 ## ⭐ OOD app
 This web-only app allows OODs to check in on the accountability of their company, send messages without flooding everybody's emails, and react to a fire alarm efficiently.
-## ⭐ POD app (maybe)
+## ⭐ POD creation app (maybe)
 ## ⭐ RCDO app (maybe)
 ## ⭐ Mailroom app (maybe)
 
