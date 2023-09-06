@@ -1,6 +1,10 @@
 # 🔧 How to Install for Development
 
+Disclaimer: these instructions may not work, we set this up last semester and have since changed a few things.
+
 Install NodeJS https://nodejs.org/en
+
+Clone the repo
 
 Install Expo command line interface: `npm install expo-cli --global`
 
@@ -14,8 +18,6 @@ Choose the Blank template.
 
 Name the temporary app whatever you want.
 
-Now clone the repo.
-
 Copy \node_modules from your temporary app into \cadet-app in the repo.
 
 Also copy \node_modules into \ood-app in the repo.
@@ -28,7 +30,7 @@ Download some dependencies `npm install expo-updates`
 
 You'll need to download these dependencies inside \ood-app as well.
 
-Ask someone on the dev team for secret-config.ts. Place this file inside \bear-necessities
+Ask someone on the dev team for secret-config.ts. Place this file inside \ood-app and \cadet-app
 
 Start the app `npx expo start`
 
