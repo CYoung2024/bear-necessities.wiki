@@ -15,3 +15,6 @@ https://cgacademy-my.sharepoint.com/:w:/g/personal/charles_r_young_uscga_edu/EV0
 
 Backend analysis
 https://cgacademy-my.sharepoint.com/:w:/g/personal/charles_r_young_uscga_edu/EWLm7iWhphtAnXtA8StdkZsBx1idWoc5dYACPjJzZr7y9w?e=ht9sEj
+
+Status report 1
+https://cgacademy-my.sharepoint.com/:p:/g/personal/noah_j_mcmahon_uscga_edu/EdMeKXEzLgNCs3DWBxaCAowBzJPaub8nDDKyehm3NmvzWg?e=iQa8HN
