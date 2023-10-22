@@ -15,3 +15,6 @@ https://cgacademy-my.sharepoint.com/:w:/g/personal/charles_r_young_uscga_edu/EV0
 
 Status report 1
 https://cgacademy-my.sharepoint.com/:p:/g/personal/noah_j_mcmahon_uscga_edu/EdMeKXEzLgNCs3DWBxaCAowBzJPaub8nDDKyehm3NmvzWg?e=iQa8HN
+
+Single Page vs Multi Page Application (for analysis of alternatives)
+https://cgacademy-my.sharepoint.com/:w:/g/personal/charles_r_young_uscga_edu/ETkJuRl35IlPsISjKsm2SjMBmPlMbqfWLfaY82sXLDMaHg?e=a0QwFs
