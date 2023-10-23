@@ -18,3 +18,6 @@ https://cgacademy-my.sharepoint.com/:p:/g/personal/noah_j_mcmahon_uscga_edu/EdMe
 
 Single Page vs Multi Page Application (for analysis of alternatives)
 https://cgacademy-my.sharepoint.com/:w:/g/personal/charles_r_young_uscga_edu/ETkJuRl35IlPsISjKsm2SjMBmPlMbqfWLfaY82sXLDMaHg?e=a0QwFs
+
+Database Analysis (for analysis of alternatives)
+https://cgacademy-my.sharepoint.com/:w:/g/personal/charles_r_young_uscga_edu/EWLm7iWhphtAnXtA8StdkZsBx1idWoc5dYACPjJzZr7y9w
