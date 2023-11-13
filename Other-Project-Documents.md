@@ -27,3 +27,6 @@ https://cgacademy-my.sharepoint.com/:w:/g/personal/charles_r_young_uscga_edu/ETV
 
 Gantt Chart
 https://cgacademy-my.sharepoint.com/:x:/g/personal/charles_r_young_uscga_edu/Efiqsdbh-lVOkEx5igk6QtABkDY7tkDMKhNRbrB9z9xwjA?e=9RWa4E
+
+Midterm Paper Draft
+https://cgacademy-my.sharepoint.com/:w:/g/personal/charles_r_young_uscga_edu/EVmxEx4-8N9Cp5AryeNDfHUB8xAMD0Ml2OgqJeqVUUHzWg?e=o9Dwco
