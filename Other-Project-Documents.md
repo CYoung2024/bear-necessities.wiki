@@ -40,3 +40,4 @@ Semester 1 Status Report
 https://cgacademy-my.sharepoint.com/:p:/g/personal/noah_j_mcmahon_uscga_edu/EStpoLPXYlBEuk1lM57p3S0Bmt_hjvtpIVsqY_V53hdhkw?e=XEXyIV
 
 Midterm Paper Final
+https://cgacademy-my.sharepoint.com/:w:/g/personal/charles_r_young_uscga_edu/EVPjoW7xBdRMkbfe9JdkSCsBacFv1sz61qRHtAOZ3ucH0w?e=I0vy6f
