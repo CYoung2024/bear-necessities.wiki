@@ -36,5 +36,7 @@ https://cgacademy-my.sharepoint.com/:x:/g/personal/charles_r_young_uscga_edu/Efi
 Midterm Paper Draft
 https://cgacademy-my.sharepoint.com/:w:/g/personal/charles_r_young_uscga_edu/EZs7k12g4MdOhvKL6t6LNIEBmA-XJc5Nb2OcWa6MF0fJ3w?e=VHqcMl
 
-https://cgacademy-my.sharepoint.com/:p:/g/personal/noah_j_mcmahon_uscga_edu/EStpoLPXYlBEuk1lM57p3S0Bmt_hjvtpIVsqY_V53hdhkw?e=XEXyIV
 Semester 1 Status Report
+https://cgacademy-my.sharepoint.com/:p:/g/personal/noah_j_mcmahon_uscga_edu/EStpoLPXYlBEuk1lM57p3S0Bmt_hjvtpIVsqY_V53hdhkw?e=XEXyIV
+
+Midterm Paper Final
