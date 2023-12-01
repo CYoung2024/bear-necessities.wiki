@@ -22,6 +22,9 @@ https://cgacademy-my.sharepoint.com/:w:/g/personal/charles_r_young_uscga_edu/ETk
 Database Analysis (for analysis of alternatives)
 https://cgacademy-my.sharepoint.com/:w:/g/personal/charles_r_young_uscga_edu/EWLm7iWhphtAnXtA8StdkZsBx1idWoc5dYACPjJzZr7y9w
 
+Status Report 2
+https://cgacademy-my.sharepoint.com/:p:/g/personal/noah_j_mcmahon_uscga_edu/EZ8LmMhCCe5Lt2fU6JORL04ByklIGvZf0SaQIxEea0aeyw?e=C49vi6
+
 Work Breakdown Structure
 https://cgacademy-my.sharepoint.com/:w:/g/personal/charles_r_young_uscga_edu/ETVOH3XokDZDuZYKXZf4ZXIBqFk_x0Jqrb_QCunzp2PBlQ?e=AbgyaJ
 
