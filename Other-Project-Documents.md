@@ -41,3 +41,6 @@ https://cgacademy-my.sharepoint.com/:p:/g/personal/noah_j_mcmahon_uscga_edu/EStp
 
 Midterm Paper Final
 https://cgacademy-my.sharepoint.com/:w:/g/personal/charles_r_young_uscga_edu/EVPjoW7xBdRMkbfe9JdkSCsBacFv1sz61qRHtAOZ3ucH0w?e=I0vy6f
+
+Semester 1 Poster
+https://cgacademy-my.sharepoint.com/:p:/g/personal/noah_j_mcmahon_uscga_edu/ER1tEfUuEQBKm62Gl1zrCN8B1-R3NA832QtixVnUHXG12g?e=7wf3kd
