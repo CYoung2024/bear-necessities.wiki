@@ -4,6 +4,9 @@
 
 # OOD App
 
+# Github
+Don't put secret items in the repository! Add them as secrets https://docs.expo.dev/build-reference/variables/#using-secrets-in-environment-variables
+
 # ❓ FAQ
 
 - How do I fix vulnerabilities found by npm? \
