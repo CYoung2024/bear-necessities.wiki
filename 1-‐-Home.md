@@ -1,12 +1,8 @@
 # 🐻 Bear Necessities
 
-App made by cadets, for cadets.
+Cross-platform, cloud connected application suite made by cadets, for cadets.
 
-Includes:
-
-- Accountability features like signing IFN, notifications for fire drills, etc.
-- Super fun messageboard
-- and more!
+Welcome to the Bear Necessities Wiki! 
 
 
 
