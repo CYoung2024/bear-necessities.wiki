@@ -4,8 +4,8 @@ All stuff required for capstone class. Must be in the USCGA tenant to view
 
 * [Stakeholder presentation](https://cgacademy-my.sharepoint.com/:p:/g/personal/charles_r_young_uscga_edu/EdT4UnpbN01Mt6KoqmIc630BTIquCMwg1odlThb98BhHCA) - IS wanted a feasibility analysis of the app and a comparison to a similar app built with PowerApps.
 
-Framework analysis
-https://cgacademy-my.sharepoint.com/:w:/g/personal/charles_r_young_uscga_edu/EY6w6q6uy3JElIH9VPKBXD0BiEwxZeHab-AWn2M0OjDnQw?e=GvM1uE
+* [Framework analysis]
+(https://cgacademy-my.sharepoint.com/:w:/g/personal/charles_r_young_uscga_edu/EY6w6q6uy3JElIH9VPKBXD0BiEwxZeHab-AWn2M0OjDnQw) - The "analysis of alternatives" assignment conveniently aligned with the analysis we just ran on React Native vs. PowerApps
 
 Requirements
 https://cgacademy-my.sharepoint.com/:w:/g/personal/charles_r_young_uscga_edu/ETc06bmOSY1PgUMGJiyeRU0B7e41QEuIJbzsyaYwOdHZ4Q?e=Myh8Wi
