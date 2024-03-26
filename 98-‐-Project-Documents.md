@@ -1,8 +1,8 @@
 All stuff required for capstone class. Must be in the USCGA tenant to view
 
-* [Abstract/Summary](https://cgacademy-my.sharepoint.com/:w:/g/personal/charles_r_young_uscga_edu/EXvTz2WHb8FJti24ZPOJxLMB2V7_EdG43EsbtrRmfkRpzA)
+* [Abstract/Summary](https://cgacademy-my.sharepoint.com/:w:/g/personal/charles_r_young_uscga_edu/EXvTz2WHb8FJti24ZPOJxLMB2V7_EdG43EsbtrRmfkRpzA) - Capstone instructors will use this to introduce your project to important people. Maybe spend a little more time on this than we did.
 
-* [Stakeholder presentation](https://cgacademy-my.sharepoint.com/:p:/g/personal/charles_r_young_uscga_edu/EdT4UnpbN01Mt6KoqmIc630BTIquCMwg1odlThb98BhHCA?e=GFRiGE)
+* [Stakeholder presentation](https://cgacademy-my.sharepoint.com/:p:/g/personal/charles_r_young_uscga_edu/EdT4UnpbN01Mt6KoqmIc630BTIquCMwg1odlThb98BhHCA) - IS wanted a feasibility analysis of the app and a comparison to a similar app built with PowerApps.
 
 Framework analysis
 https://cgacademy-my.sharepoint.com/:w:/g/personal/charles_r_young_uscga_edu/EY6w6q6uy3JElIH9VPKBXD0BiEwxZeHab-AWn2M0OjDnQw?e=GvM1uE
