@@ -44,3 +44,6 @@ https://cgacademy-my.sharepoint.com/:w:/g/personal/charles_r_young_uscga_edu/EVP
 
 Semester 1 Poster
 https://cgacademy-my.sharepoint.com/:p:/g/personal/noah_j_mcmahon_uscga_edu/ER1tEfUuEQBKm62Gl1zrCN8B1-R3NA832QtixVnUHXG12g?e=7wf3kd
+
+Status Report 3 
+https://cgacademy-my.sharepoint.com/:p:/g/personal/noah_j_mcmahon_uscga_edu/EeQ_wrfzHPRBqMYjiKGddMIBkfryRnOSiplW44Jyx47OGw?e=aSlvgW
