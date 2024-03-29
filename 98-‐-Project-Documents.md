@@ -6,18 +6,16 @@ All stuff required for capstone class. Must be in the USCGA tenant to view
 
 * [Framework analysis](https://cgacademy-my.sharepoint.com/:w:/g/personal/charles_r_young_uscga_edu/EY6w6q6uy3JElIH9VPKBXD0BiEwxZeHab-AWn2M0OjDnQw) - The "analysis of alternatives" assignment conveniently aligned with the analysis we just ran on React Native vs. PowerApps
 
+* [Single Page vs Multi Page Application](https://cgacademy-my.sharepoint.com/:w:/g/personal/charles_r_young_uscga_edu/ETkJuRl35IlPsISjKsm2SjMBmPlMbqfWLfaY82sXLDMaHg) - Also for analysis of alternatives
+
+* [Database Analysis](https://cgacademy-my.sharepoint.com/:w:/g/personal/charles_r_young_uscga_edu/EWLm7iWhphtAnXtA8StdkZsBx1idWoc5dYACPjJzZr7y9w) - Also for analysis of alternatives
+
 * [Requirements](https://cgacademy-my.sharepoint.com/:w:/g/personal/charles_r_young_uscga_edu/ETc06bmOSY1PgUMGJiyeRU0B7e41QEuIJbzsyaYwOdHZ4Q)
 
 * [Initial research paper](https://cgacademy-my.sharepoint.com/:w:/g/personal/charles_r_young_uscga_edu/EV08fD4q_wdFvNCyEd9hTtwBBk4G8MfRO7xQe1LRw47GdQ) - Many of the capstone class deliverables do not fit the project well.
 
 Status report 1
 https://cgacademy-my.sharepoint.com/:p:/g/personal/noah_j_mcmahon_uscga_edu/EdMeKXEzLgNCs3DWBxaCAowBzJPaub8nDDKyehm3NmvzWg?e=iQa8HN
-
-Single Page vs Multi Page Application (for analysis of alternatives)
-https://cgacademy-my.sharepoint.com/:w:/g/personal/charles_r_young_uscga_edu/ETkJuRl35IlPsISjKsm2SjMBmPlMbqfWLfaY82sXLDMaHg?e=a0QwFs
-
-Database Analysis (for analysis of alternatives)
-https://cgacademy-my.sharepoint.com/:w:/g/personal/charles_r_young_uscga_edu/EWLm7iWhphtAnXtA8StdkZsBx1idWoc5dYACPjJzZr7y9w
 
 Status Report 2
 https://cgacademy-my.sharepoint.com/:p:/g/personal/noah_j_mcmahon_uscga_edu/EZ8LmMhCCe5Lt2fU6JORL04ByklIGvZf0SaQIxEea0aeyw?e=C49vi6
