@@ -26,9 +26,8 @@ All stuff required for capstone class. Must be in the USCGA tenant to view
 
 * [Midterm Paper Final](https://cgacademy-my.sharepoint.com/:w:/g/personal/charles_r_young_uscga_edu/EVPjoW7xBdRMkbfe9JdkSCsBacFv1sz61qRHtAOZ3ucH0w)
 
-* [Semester 1 Presentation](https://cgacademy-my.sharepoint.com/:p:/g/personal/noah_j_mcmahon_uscga_edu/EStpoLPXYlBEuk1lM57p3S0Bmt_hjvtpIVsqY_V53hdhkw) - Dark theme 😤
+* [Semester 1 Presentation](https://cgacademy-my.sharepoint.com/:p:/g/personal/noah_j_mcmahon_uscga_edu/EStpoLPXYlBEuk1lM57p3S0Bmt_hjvtpIVsqY_V53hdhkw) - Dark theme and sexy animations😤
 
 * [Semester 1 Poster](https://cgacademy-my.sharepoint.com/:p:/g/personal/noah_j_mcmahon_uscga_edu/ER1tEfUuEQBKm62Gl1zrCN8B1-R3NA832QtixVnUHXG12g) - Matching color scheme 😤
 
-Status Report 3 
-https://cgacademy-my.sharepoint.com/:p:/g/personal/noah_j_mcmahon_uscga_edu/EeQ_wrfzHPRBqMYjiKGddMIBkfryRnOSiplW44Jyx47OGw?e=aSlvgW
+* [Status report 3](https://cgacademy-my.sharepoint.com/:p:/g/personal/noah_j_mcmahon_uscga_edu/EeQ_wrfzHPRBqMYjiKGddMIBkfryRnOSiplW44Jyx47OGw)
