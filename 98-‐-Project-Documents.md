@@ -31,3 +31,5 @@ All stuff required for capstone class. Must be in the USCGA tenant to view
 * [Semester 1 Poster](https://cgacademy-my.sharepoint.com/:p:/g/personal/noah_j_mcmahon_uscga_edu/ER1tEfUuEQBKm62Gl1zrCN8B1-R3NA832QtixVnUHXG12g) - Matching color scheme 😤
 
 * [Status report 3](https://cgacademy-my.sharepoint.com/:p:/g/personal/noah_j_mcmahon_uscga_edu/EeQ_wrfzHPRBqMYjiKGddMIBkfryRnOSiplW44Jyx47OGw)
+
+* [Diagrams](https://cgacademy-my.sharepoint.com/:p:/g/personal/charles_r_young_uscga_edu/EQW8Mu7ID6xGpOmcXTonpGoBPNMKwTfMZX57XZs7Kn8x2g?e=wHrKUl) - For Mr. Gold
