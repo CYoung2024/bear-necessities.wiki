@@ -33,3 +33,5 @@ All stuff required for capstone class. Must be in the USCGA tenant to view
 * [Status report 3](https://cgacademy-my.sharepoint.com/:p:/g/personal/noah_j_mcmahon_uscga_edu/EeQ_wrfzHPRBqMYjiKGddMIBkfryRnOSiplW44Jyx47OGw)
 
 * [Diagrams](https://cgacademy-my.sharepoint.com/:p:/g/personal/charles_r_young_uscga_edu/EQW8Mu7ID6xGpOmcXTonpGoBPNMKwTfMZX57XZs7Kn8x2g?e=wHrKUl) - For Mr. Gold
+
+* [Social impacts paper](https://cgacademy-my.sharepoint.com/:w:/g/personal/charles_r_young_uscga_edu/EWocgU0NX-1Arv_L1kk4HB4BN3xdYndYAWA-P7F3aVTIcA?e=DzWW46) - Possibly the dumbest assignment yet
