@@ -16,25 +16,19 @@ All stuff required for capstone class. Must be in the USCGA tenant to view
 
 * [Status report 1](https://cgacademy-my.sharepoint.com/:p:/g/personal/noah_j_mcmahon_uscga_edu/EdMeKXEzLgNCs3DWBxaCAowBzJPaub8nDDKyehm3NmvzWg)
 
-* [Status Report 2](https://cgacademy-my.sharepoint.com/:p:/g/personal/noah_j_mcmahon_uscga_edu/EZ8LmMhCCe5Lt2fU6JORL04ByklIGvZf0SaQIxEea0aeyw)
+* [Status report 2](https://cgacademy-my.sharepoint.com/:p:/g/personal/noah_j_mcmahon_uscga_edu/EZ8LmMhCCe5Lt2fU6JORL04ByklIGvZf0SaQIxEea0aeyw)
 
-Work Breakdown Structure
-https://cgacademy-my.sharepoint.com/:w:/g/personal/charles_r_young_uscga_edu/ETVOH3XokDZDuZYKXZf4ZXIBqFk_x0Jqrb_QCunzp2PBlQ?e=AbgyaJ
+* [Work Breakdown Structure](https://cgacademy-my.sharepoint.com/:w:/g/personal/charles_r_young_uscga_edu/ETVOH3XokDZDuZYKXZf4ZXIBqFk_x0Jqrb_QCunzp2PBlQ)
 
-Gantt Chart
-https://cgacademy-my.sharepoint.com/:x:/g/personal/charles_r_young_uscga_edu/Efiqsdbh-lVOkEx5igk6QtABkDY7tkDMKhNRbrB9z9xwjA?e=9RWa4E
+* [Gantt Chart](https://cgacademy-my.sharepoint.com/:x:/g/personal/charles_r_young_uscga_edu/Efiqsdbh-lVOkEx5igk6QtABkDY7tkDMKhNRbrB9z9xwjA) - Can you tell we didn't feel like doing this one?
 
-Midterm Paper Draft
-https://cgacademy-my.sharepoint.com/:w:/g/personal/charles_r_young_uscga_edu/EZs7k12g4MdOhvKL6t6LNIEBmA-XJc5Nb2OcWa6MF0fJ3w?e=VHqcMl
+* [Midterm Paper Draft](https://cgacademy-my.sharepoint.com/:w:/g/personal/charles_r_young_uscga_edu/EZs7k12g4MdOhvKL6t6LNIEBmA-XJc5Nb2OcWa6MF0fJ3w) - Writing a paper about a software engineering project makes no sense.
 
-Semester 1 Status Report
-https://cgacademy-my.sharepoint.com/:p:/g/personal/noah_j_mcmahon_uscga_edu/EStpoLPXYlBEuk1lM57p3S0Bmt_hjvtpIVsqY_V53hdhkw?e=XEXyIV
+* [Midterm Paper Final](https://cgacademy-my.sharepoint.com/:w:/g/personal/charles_r_young_uscga_edu/EVPjoW7xBdRMkbfe9JdkSCsBacFv1sz61qRHtAOZ3ucH0w)
 
-Midterm Paper Final
-https://cgacademy-my.sharepoint.com/:w:/g/personal/charles_r_young_uscga_edu/EVPjoW7xBdRMkbfe9JdkSCsBacFv1sz61qRHtAOZ3ucH0w?e=I0vy6f
+* [Semester 1 Presentation](https://cgacademy-my.sharepoint.com/:p:/g/personal/noah_j_mcmahon_uscga_edu/EStpoLPXYlBEuk1lM57p3S0Bmt_hjvtpIVsqY_V53hdhkw) - Dark theme 😤
 
-Semester 1 Poster
-https://cgacademy-my.sharepoint.com/:p:/g/personal/noah_j_mcmahon_uscga_edu/ER1tEfUuEQBKm62Gl1zrCN8B1-R3NA832QtixVnUHXG12g?e=7wf3kd
+* [Semester 1 Poster](https://cgacademy-my.sharepoint.com/:p:/g/personal/noah_j_mcmahon_uscga_edu/ER1tEfUuEQBKm62Gl1zrCN8B1-R3NA832QtixVnUHXG12g) - Matching color scheme 😤
 
 Status Report 3 
 https://cgacademy-my.sharepoint.com/:p:/g/personal/noah_j_mcmahon_uscga_edu/EeQ_wrfzHPRBqMYjiKGddMIBkfryRnOSiplW44Jyx47OGw?e=aSlvgW
