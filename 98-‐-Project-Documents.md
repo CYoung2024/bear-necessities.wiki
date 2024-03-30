@@ -26,7 +26,7 @@ All stuff required for capstone class. Must be in the USCGA tenant to view
 
 * [Midterm Paper Final](https://cgacademy-my.sharepoint.com/:w:/g/personal/charles_r_young_uscga_edu/EVPjoW7xBdRMkbfe9JdkSCsBacFv1sz61qRHtAOZ3ucH0w)
 
-* [Semester 1 Presentation](https://cgacademy-my.sharepoint.com/:p:/g/personal/noah_j_mcmahon_uscga_edu/EStpoLPXYlBEuk1lM57p3S0Bmt_hjvtpIVsqY_V53hdhkw) - Dark theme and sexy animations😤
+* [Semester 1 Presentation](https://cgacademy-my.sharepoint.com/:p:/g/personal/noah_j_mcmahon_uscga_edu/EStpoLPXYlBEuk1lM57p3S0Bmt_hjvtpIVsqY_V53hdhkw) - Dark theme and sexy animations 😤
 
 * [Semester 1 Poster](https://cgacademy-my.sharepoint.com/:p:/g/personal/noah_j_mcmahon_uscga_edu/ER1tEfUuEQBKm62Gl1zrCN8B1-R3NA832QtixVnUHXG12g) - Matching color scheme 😤
 
@@ -34,4 +34,4 @@ All stuff required for capstone class. Must be in the USCGA tenant to view
 
 * [Diagrams](https://cgacademy-my.sharepoint.com/:p:/g/personal/charles_r_young_uscga_edu/EQW8Mu7ID6xGpOmcXTonpGoBPNMKwTfMZX57XZs7Kn8x2g?e=wHrKUl) - For Mr. Gold
 
-* [Social impacts paper](https://cgacademy-my.sharepoint.com/:w:/g/personal/charles_r_young_uscga_edu/EWocgU0NX-1Arv_L1kk4HB4BN3xdYndYAWA-P7F3aVTIcA?e=DzWW46) - Possibly the dumbest assignment yet
+* [Social impacts paper](https://cgacademy-my.sharepoint.com/:w:/g/personal/charles_r_young_uscga_edu/EWocgU0NX-1Arv_L1kk4HB4BN3xdYndYAWA-P7F3aVTIcA?e=DzWW46) - Possibly the dumbest assignment all year
