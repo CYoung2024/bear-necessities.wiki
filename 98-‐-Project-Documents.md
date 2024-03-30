@@ -14,11 +14,9 @@ All stuff required for capstone class. Must be in the USCGA tenant to view
 
 * [Initial research paper](https://cgacademy-my.sharepoint.com/:w:/g/personal/charles_r_young_uscga_edu/EV08fD4q_wdFvNCyEd9hTtwBBk4G8MfRO7xQe1LRw47GdQ) - Many of the capstone class deliverables do not fit the project well.
 
-Status report 1
-https://cgacademy-my.sharepoint.com/:p:/g/personal/noah_j_mcmahon_uscga_edu/EdMeKXEzLgNCs3DWBxaCAowBzJPaub8nDDKyehm3NmvzWg?e=iQa8HN
+* [Status report 1](https://cgacademy-my.sharepoint.com/:p:/g/personal/noah_j_mcmahon_uscga_edu/EdMeKXEzLgNCs3DWBxaCAowBzJPaub8nDDKyehm3NmvzWg)
 
-Status Report 2
-https://cgacademy-my.sharepoint.com/:p:/g/personal/noah_j_mcmahon_uscga_edu/EZ8LmMhCCe5Lt2fU6JORL04ByklIGvZf0SaQIxEea0aeyw?e=C49vi6
+* [Status Report 2](https://cgacademy-my.sharepoint.com/:p:/g/personal/noah_j_mcmahon_uscga_edu/EZ8LmMhCCe5Lt2fU6JORL04ByklIGvZf0SaQIxEea0aeyw)
 
 Work Breakdown Structure
 https://cgacademy-my.sharepoint.com/:w:/g/personal/charles_r_young_uscga_edu/ETVOH3XokDZDuZYKXZf4ZXIBqFk_x0Jqrb_QCunzp2PBlQ?e=AbgyaJ
