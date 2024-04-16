@@ -35,3 +35,5 @@ All stuff required for capstone class. Must be in the USCGA tenant to view
 * [Diagrams](https://cgacademy-my.sharepoint.com/:p:/g/personal/charles_r_young_uscga_edu/EQW8Mu7ID6xGpOmcXTonpGoBPNMKwTfMZX57XZs7Kn8x2g?e=wHrKUl) - For Mr. Gold
 
 * [Social impacts paper](https://cgacademy-my.sharepoint.com/:w:/g/personal/charles_r_young_uscga_edu/EWocgU0NX-1Arv_L1kk4HB4BN3xdYndYAWA-P7F3aVTIcA?e=kColJ2) - Possibly the dumbest assignment all year, shoutout ChatGPT.
+
+* [Final Presentation](https://cgacademy-my.sharepoint.com/:p:/g/personal/charles_r_young_uscga_edu/EUG4aRtSNWpCrJnR1goB8WABEvvwLiR9n1QTTAn2VXCx_w?e=RqtPxX)
