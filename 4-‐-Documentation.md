@@ -1,9 +1,4 @@
+# Authentication
+Azure EntraID handles authentication within the app. LoginScreen.tsx contains the code for the OAuth2.0 login. Most of that code is a black box to me, but the end result is a token that allows access to the rest of Azure's resources. Any user in the tenant can log in if they have a username and password. Ideally, the whole Azure tenant we have created would be replicated within the Academy's tenant, so that cadets can log in with .edu addresses.
 
-
-
-
-
-- How do I fix vulnerabilities found by npm? \
-   ![image](https://github.com/CYoung2024/bear-necessities/assets/46425874/939069e1-7ca6-4716-afb2-4c384761b0c5) \
-No clue - we've just been ignoring them. Pretty sure they're harmless. \
-https://overreacted.io/npm-audit-broken-by-design/
+# Database
