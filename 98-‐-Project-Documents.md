@@ -1,4 +1,4 @@
-All stuff required for capstone class. Must be in the USCGA tenant to view
+All stuff required for capstone class. Must be in the USCGA tenant to view. Hopefully it will stick around but idk when they deprovision our .edu accounts
 
 * [Abstract/Summary](https://cgacademy-my.sharepoint.com/:w:/g/personal/charles_r_young_uscga_edu/EXvTz2WHb8FJti24ZPOJxLMB2V7_EdG43EsbtrRmfkRpzA) - Capstone instructors will use this to introduce your project to important people. Maybe spend a little more time on this than we did.
 
@@ -37,3 +37,5 @@ All stuff required for capstone class. Must be in the USCGA tenant to view
 * [Social impacts paper](https://cgacademy-my.sharepoint.com/:w:/g/personal/charles_r_young_uscga_edu/EWocgU0NX-1Arv_L1kk4HB4BN3xdYndYAWA-P7F3aVTIcA?e=kColJ2) - Possibly the dumbest assignment all year, shoutout ChatGPT.
 
 * [Final Presentation](https://cgacademy-my.sharepoint.com/:p:/g/personal/charles_r_young_uscga_edu/EUG4aRtSNWpCrJnR1goB8WABEvvwLiR9n1QTTAn2VXCx_w?e=RqtPxX)
+
+* [Final Poster](https://cgacademy-my.sharepoint.com/:p:/g/personal/charles_r_young_uscga_edu/Eaz-n8XpHbRDpbG3hwbDu60BQ8Dau0EpY7Cj5LJHqmbYOw?e=Slvghb)
