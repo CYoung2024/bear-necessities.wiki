@@ -18,7 +18,7 @@ If this is not done from a separate application, it would have to be scraped fro
 
 **Back-End:** Microsoft Azure <a href="https://azure.microsoft.com/" title="Azure"><img src="https://github.com/get-icon/geticon/raw/master/icons/azure.svg" alt="Azure" width="100px" height="21px"></a>
 
-- Firebase is a backend-as-a-service (BaaS) platform that provides a wide range of services for mobile and web app development, including authentication, real-time databases, cloud storage, hosting, and more. Firebase can be used with both Expo and React Native to add powerful backend functionality to your cross-platform applications. Firebase provides authentication services that can be used to manage user authentication and authorization in your cross-platform applications. Both Expo and React Native can integrate with Firebase Authentication to provide secure authentication services for your applications. Firebase also provides serverless cloud functions that can be used to add custom logic to your cross-platform applications. These functions can be written in JavaScript and can be triggered by events in your application, such as changes to the Realtime Database.
+- Microsoft Azure is a robust Infrastructure as a Service (IaaS) cloud computing platform that serves as an ideal backend for applications by offering a wide array of services, including virtual machines, databases, storage solutions, and advanced analytics. We used it to host a SQL database, make API calls, and authenticate users. It's expensive and difficult to get the hang of.
 
 **Dev Tools:** Expo <a href="https://expo.io/" title="Expo"><img src="https://github.com/get-icon/geticon/raw/master/icons/expo.svg" alt="Expo" width="21px" height="21px"></a>
 
