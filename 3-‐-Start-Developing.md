@@ -1,6 +1,6 @@
 # 🔧 How to Install for Development
 
-Disclaimer: I've got no clue if this still works. We wrote this in Fall 2023
+Disclaimer: I've got no clue if this still works. We wrote this in Fall 2023. Mr Gold has secret-config.ts, but the code was changed to have secrets uploaded to expo
 
 Install NodeJS https://nodejs.org/en
 
