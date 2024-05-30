@@ -1,6 +1,6 @@
 # 🔧 How to Install for Development
 
-Disclaimer: these instructions may not work, we set this up last semester and have since changed a few things.
+Disclaimer: I've got no clue if this still works. We wrote this in Fall 2023
 
 Install NodeJS https://nodejs.org/en
 
